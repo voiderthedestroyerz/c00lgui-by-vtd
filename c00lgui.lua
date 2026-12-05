@@ -843,6 +843,62 @@ page3:addButton("RC7 Remake by Stygian", function()
     loadRemote("https://pastebin.com/raw/b787QKMQ")
 end)
 
+page3:addButton("Gui Builder V4 [BETA]", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-Gui-Builder-V3-BETA-228777")
+end)
+
+page3:addButton("F3X 1sw0rd1 Leaked By c00l857746", function()
+    loadRemote("https://raw.githubusercontent.com/F3xPANEL8777/Ok/refs/heads/main/1SOF3X")
+end)
+
+page3:addButton("Project f3x executor pro", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-Project-f3x-executor-pro-232772")
+end)
+
+page3:addButton("Bacons_revenge F3X GUI", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-Bacons_revenge-F3X-GUI-230241")
+end)
+
+page3:addButton("Fanmade Tubers93 F3X GUI", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-Fanmade-Tubers93-F3X-GUI-229789")
+end)
+
+page3:addButton("Avatar maker f3x", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-Avatar-maker-f3x-233611")
+end)
+
+page3:addButton("F3x Skeleton Skybox fixed", function()
+    loadRemote("https://pastebin.com/raw/gHj4CV27")
+end)
+
+page3:addButton("C00LGUI[F3X]", function()
+    loadRemote("https://raw.githubusercontent.com/sunday0727192647/DontClick.exe/refs/heads/main/c00lguiByBlue2Spooky%20(4).txt")
+end)
+
+page3:addButton("C00lgui Reborn by VTD", function()
+    loadRemote("https://raw.githubusercontent.com/voiderthedestroyerz/C00lguis/refs/heads/main/c00lguirevamped.lua")
+end)
+
+page3:addButton("Rc7 GUI V1", function()
+    loadRemote("https://raw.githubusercontent.com/CoreGui/Scripts/main/RC7")
+end)
+
+page3:addButton("Gui maker v3 op keyless", function()
+    loadRemote("https://script-lua-gui-creator-beta.onrender.com/loader4")
+end)
+
+page3:addButton("F3X MAP CONVERTER)(OP BRO TRUST)", function()
+    loadRemote("https://scriptblox.com/raw/Universal-Script-F3X-map-converter-135230")")
+end)
+
+page3:addButton("Stummy guns lua(by yoolz ro wtv)", function()
+    loadRemote("https://pastefy.app/x0Rzut5s/raw")")
+end)
+
+page3:addButton("Voiderz Hub", function()
+    loadRemote("https://raw.githubusercontent.com/voiderthedestroyerz/Scripts-archive/refs/heads/main/voiderzfetrollinggui.lua")
+end)
+
 page3:addButton("Voiderz Hub", function()
     loadRemote("https://raw.githubusercontent.com/voiderthedestroyerz/Scripts-archive/refs/heads/main/voiderzfetrollinggui.lua")
 end)
